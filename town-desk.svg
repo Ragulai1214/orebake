@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480">
+<defs>
+<pattern id="flags" width="159" height="100" patternUnits="userSpaceOnUse">
+<g stroke="#253754" stroke-width="5" stroke-linejoin="round">
+<path fill="#ff6086" d="M0 16h53L26 68Z"/><path fill="#fcd546" d="M53 16h53L80 78Z"/><path fill="#a7e65a" d="M106 16h53l-26 52Z"/></g></pattern>
+<g id="badge" fill="#fcd546"><path d="M-36 -9L-40 -34L-18 -22Q0 -29 18 -22L40 -34L36 -9Q48 31 0 31T-36 -9Z"/><circle r="18" fill="white"/><circle r="7" fill="#253754"/></g>
+</defs>
+<g stroke="#253754" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<g id="window"><rect width="235" height="232" fill="#fff4c6"/><path fill="#93def7" d="M12 12H223V220H12Z"/><path fill="#fffdf0" stroke="none" d="M15 134Q39 79 80 115Q130 24 174 118Q194 108 220 138V176H15Z"/><path fill="#86cf98" d="M12 176Q61 114 105 172Q164 108 223 162V220H12Z"/><path d="M117 14V217M14 74H220" stroke="#fff4c6" stroke-width="10"/></g>
+<g id="sweet"><path d="M-40 -16L-13 -6H14L40 -16L36 0L40 16L14 6H-13L-40 16L-36 0Z"/><ellipse rx="23" ry="18"/><path d="M-9 -7L-4 -10" stroke="white"/></g>
+</defs>
+<path fill="#96e1da" d="M-5 -5H1125V484H-5Z"/>
+<use href="#window" x="-45" y="81"/><use href="#window" x="930" y="81"/>
+<path fill="#edb97e" d="M0 327H1120V480H0Z"/>
+<rect x="263" y="65" width="594" height="284" rx="9" fill="#ffdf9e"/>
+<rect x="278" y="80" width="564" height="248" fill="#418580"/>
+<rect x="224" y="107" width="192" height="100" rx="12" fill="#fffdf1"/>
+<text x="320" y="179" text-anchor="middle" font-family="sans-serif" font-size="58" font-weight="900" stroke-width="1" fill="#253754">受 付</text>
+<use href="#badge" transform="translate(560 157) scale(1.15)"/>
+<path fill="#fffdf1" d="M677 104l127 10 -10 116 -127 -10Z"/>
+<path stroke="#94c8c7" d="M700 142l76 6M698 165l76 6M696 188l40 3"/>
+<circle cx="742" cy="111" r="8" fill="#ff6086"/>
+<path d="M0 16H1120"/><rect width="1120" height="90" fill="url(#flags)" stroke="none"/>
+<path fill="#fffcdf" d="M56 331H1064V489H56Z"/>
+<path fill="#ff6086" stroke="none" d="M100 340h80v145h-80ZM260 340h80v145h-80ZM420 340h80v145h-80ZM580 340h80v145h-80ZM740 340h80v145h-80ZM900 340h80v145h-80Z"/>
+<rect x="34" y="307" width="1052" height="37" rx="8" fill="#ffda9a"/>
+<path d="M117 307V267H305V307Z" fill="#fffdf1"/><path d="M118 289H303M220 263l52 -56" stroke-width="9"/>
+<rect x="644" y="254" width="58" height="52" rx="7" fill="#f9fff3"/><path d="M659 253l-8 -44M674 251l13 -58" stroke-width="10"/>
+<use href="#sweet" transform="translate(819 251) rotate(-24)" fill="#ff6086"/><use href="#sweet" transform="translate(937 246) rotate(16)" fill="#a7e65a"/><use href="#sweet" transform="translate(879 228) rotate(27)" fill="#fcd546"/>
+<path fill="#ffc171" d="M780 251H979L966 306H793Z"/><path d="M777 251H981" stroke-width="10"/>
+</g></svg>

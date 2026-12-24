@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f38988"/><stop offset=".76" stop-color="#ffde87"/></linearGradient>
+ <g id="glass"><rect width="127" height="115" fill="#fff3bf"/><path fill="#ffba69" d="M10 10H117V105H10Z"/><path d="M63 12V102M12 43H115" stroke="#fff3bf" stroke-width="7"/><path d="M18 78l20-21M84 90l20-21" stroke="#ffe599"/></g>
+ <g id="tree"><path fill="#a36160" d="M-9 0V-107H9V0Z"/><path fill="#84965c" d="M-55-91Q-90-138-43-165Q-41-224 12-215Q54-210 48-167Q95-130 57-92Q33-66 0-81Q-31-62-55-91Z"/></g>
+ <g id="flags"><path fill="#ff6086" d="M0 0H50L25 45Z"/><path fill="#fcd546" d="M50 0H100L75 54Z"/><path fill="#a7e65a" d="M100 0H150L125 45Z"/></g>
+</defs>
+<g stroke="#253754" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+ <path fill="url(#sky)" stroke="none" d="M0 0H1120V480H0Z"/>
+ <circle cx="630" cy="176" r="59" fill="#fff6be" stroke="none"/>
+ <path fill="#ffe6b4" stroke="none" d="M459 105Q488 72 517 82Q567 20 630 91Q665 79 695 105ZM902 131Q935 96 981 107Q1027 45 1081 109Q1110 98 1140 131Z"/>
+ <path fill="none" d="M564 96q12-5 21 9q3-14 19-16M664 76q8-4 16 5q5-11 17-10"/>
+ <path fill="#c87879" d="M410 258Q601 111 773 246Q891 173 1125 232V375H410Z"/>
+ <path fill="#965b71" d="M492 321V261H575V237L631 197L692 237V269H749V247H850V291H878V222L948 177L1018 222V267H1125V368H492Z"/>
+ <path stroke="#ffdc85" stroke-width="14" d="M615 241h18M782 274h28M921 228h31"/>
+ <path fill="#ffbc76" d="M-5 336H1125V485H-5Z"/>
+ <path fill="#ffda99" stroke="none" d="M607 340H650L774 480H487Z"/>
+ <path fill="#ffdd9f" d="M-5 59H535V335H-5Z"/>
+ <path fill="#63b6b5" d="M-5 37H551V68H-5Z"/>
+ <use href="#glass" x="45" y="185"/><use href="#glass" x="389" y="185"/>
+ <path fill="#626889" d="M195 165H369V339H195Z"/>
+ <path fill="#ffc478" d="M208 178H356V309H208Z"/><path d="M282 177V335M267 252v26M297 252v26"/>
+ <path fill="#6bc6bf" d="M151 142H413L440 178H124Z"/>
+ <rect x="196" y="79" width="172" height="68" rx="8" fill="#fff6d6"/>
+ <text x="282" y="128" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="41" fill="#253754" stroke-width="1">公民館</text>
+ <use href="#flags" x="5" y="69"/><use href="#flags" x="380" y="69"/>
+ <path fill="#ed9472" d="M166 335H398L435 372H129Z"/><path d="M146 355H417"/>
+ <use href="#tree" transform="translate(537 341) scale(.70)"/><use href="#tree" x="1036" y="358"/>
+ <path stroke="#de8269" stroke-width="10" d="M43 413h86M849 389h70M991 451h44M576 410h31"/>
+</g></svg>

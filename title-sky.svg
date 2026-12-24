@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 840" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#288ff1"/><stop offset=".52" stop-color="#76e5ff"/><stop offset=".76" stop-color="#fffde5"/></linearGradient>
+ <linearGradient id="deck" x2="0" y2="1"><stop stop-color="#fff29a"/><stop offset="1" stop-color="#ffa73b"/></linearGradient>
+ <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="2.6" fill="#1456c2" opacity=".21"/><circle cx="12" cy="12" r="2.6" fill="#1456c2" opacity=".21"/></pattern>
+ <pattern id="tiles" width="160" height="80" patternTransform="skewX(-24)" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".23" d="M0 0H80V40H0ZM80 40H160V80H80Z"/></pattern>
+ <path id="bank" d="M-20 212Q71 138 154 210C155 106 298 108 311 199Q390 156 437 235Q526 209 565 278H-20Z"/>
+ <path id="field" d="M-15 660Q720 520 1455 660V855H-15Z"/>
+ <g id="houses" fill="#84c5de" stroke="#5696c3" stroke-width="4" stroke-linejoin="round">
+  <path d="M0 590V436H68V480H100V411H123V390H156V411H176V505H232V442L280 403L328 442V461H392V533H445V438H514V512H540V486H611V594Z"/>
+  <path d="M139 390V343M475 437V395"/><path stroke="#d3f5fb" stroke-width="11" d="M21 458h21m-21 25h21m80-44h32m-32 26h32m111-16h24m174 12h30m-30 25h30"/>
+ </g>
+</defs>
+<path fill="url(#sky)" d="M0 0H1440V840H0Z"/>
+<path fill="#fff" opacity=".19" d="M720 496L-80 13H92ZM720 496L288 0H405ZM720 496L582 0H671ZM720 496L795 0H888ZM720 496L1060 0H1176ZM720 496L1368 0H1440V42ZM720 496L1440 209V285ZM720 496L0 272V194Z"/>
+<path fill="url(#dots)" d="M0 0H535Q201 78 0 295ZM1440 0H905Q1239 78 1440 295Z"/>
+<g fill="#fffef5">
+ <use href="#bank" transform="translate(-12 -25) scale(.87)"/>
+ <use href="#bank" transform="translate(1460 -48) scale(-1.04 1.04)"/>
+ <path d="M0 302Q78 235 183 307Q262 286 322 350H0ZM1440 337Q1353 271 1300 317Q1241 292 1175 365H1440Z"/>
+</g>
+<path fill="#9be0d5" d="M0 453Q260 303 426 455Q520 378 702 478Q868 360 944 440Q1200 309 1440 459V625H0Z"/>
+<use href="#houses"/><use href="#houses" transform="translate(1440 -12) scale(-1 1)"/>
+<path fill="#98dc64" stroke="#499e87" stroke-width="6" d="M-10 482Q41 455 78 513Q135 461 209 540Q310 435 400 529Q535 479 600 544Q728 462 842 545Q916 483 1022 530Q1125 445 1220 512Q1251 448 1350 491Q1408 434 1450 465V705H-10Z"/>
+<path fill="#50bf9b" d="M-5 549Q120 520 206 587Q360 510 465 578Q651 501 810 569Q970 512 1089 571Q1210 493 1283 552Q1367 498 1445 513V715H-5Z"/>
+<use href="#field" fill="url(#deck)" stroke="#224b78" stroke-width="38"/>
+<use href="#field" fill="url(#deck)" stroke="#fffef3" stroke-width="26"/>
+<use href="#field" fill="url(#tiles)" stroke="#ffbb42" stroke-width="9"/>
+</svg>

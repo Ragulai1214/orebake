@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480">
+<defs>
+<pattern id="flags" width="159" height="100" patternUnits="userSpaceOnUse">
+<g stroke="#253754" stroke-width="5" stroke-linejoin="round">
+<path fill="#ff6086" d="M0 16h53L26 68Z"/><path fill="#fcd546" d="M53 16h53L80 78Z"/><path fill="#a7e65a" d="M106 16h53l-26 52Z"/></g></pattern>
+<g id="badge" fill="#fcd546"><path d="M-36 -9L-40 -34L-18 -22Q0 -29 18 -22L40 -34L36 -9Q48 31 0 31T-36 -9Z"/><circle r="18" fill="white"/><circle r="7" fill="#253754"/></g>
+</defs>
+<g stroke="#253754" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<defs>
+<pattern id="crowd" width="94" height="62" patternUnits="userSpaceOnUse"><rect width="94" height="62" fill="#354d72"/><g fill="#e7e9af"><circle cx="16" cy="20" r="8"/><circle cx="62" cy="46" r="9"/></g><circle cx="37" cy="32" r="8" fill="#92e9e3"/><circle cx="80" cy="16" r="9" fill="#ea9cac"/></pattern>
+<g id="wing"><path fill="#ff6086" d="M90 -6H328Q290 125 153 175L211 289H72Z"/><path d="M164 8Q158 99 121 160M248 18Q221 99 142 160" fill="none" stroke="#d83d68" stroke-width="10"/><path d="M82 149l77 15 -6 26 -75 -18Z" fill="#fcd546"/></g></defs>
+<path fill="#ffdfa1" d="M-5 -5H1125V486H-5Z"/>
+<path fill="#88dbef" d="M0 32H1120V195H0Z"/>
+<path d="M46 32V195M365 32V195M755 32V195M1074 32V195M0 107H1120" stroke="#fff2c8" stroke-width="14"/>
+<use href="#wing"/><use href="#wing" transform="translate(1120) scale(-1 1)"/>
+<path d="M0 16H1120"/><rect width="1120" height="90" fill="url(#flags)" stroke="none"/>
+<path d="M-5 218Q560 98 1125 218V380H-5Z" fill="#4376a5"/>
+<path d="M-5 241Q560 121 1125 241V380H-5Z" fill="url(#crowd)"/>
+<rect x="432" y="81" width="256" height="129" rx="15" fill="#ffdf82"/>
+<rect x="441" y="90" width="238" height="111" rx="9" fill="#354d72"/>
+<path fill="#ff6086" d="M459 106l48 39 -48 39Z"/><path fill="#92e9e3" d="M661 106l-48 39 48 39Z"/>
+<use href="#badge" transform="translate(560 146) scale(1.1)"/>
+<path d="M0 0H180L475 425H340ZM1120 0H940L645 425H780Z" fill="#fff9d84f" stroke="none"/>
+<ellipse cx="560" cy="448" rx="660" ry="189" fill="#edb97e"/>
+<ellipse cx="560" cy="453" rx="558" ry="171" fill="#fef4ba"/>
+<ellipse cx="560" cy="453" rx="535" ry="155" fill="#51ced9"/>
+<ellipse cx="560" cy="454" rx="365" ry="110" stroke="white" stroke-dasharray="18 20" fill="none"/>
+<path d="M560 300V480" stroke="white" stroke-width="8"/>
+<ellipse cx="560" cy="454" rx="100" ry="40" fill="#51ced9" stroke="white" stroke-width="8"/>
+</g></svg>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>俺のバケモンに勝てるやついる？www</title>
+<meta name="description" content="パーツを組み合わせて自分だけのバケモンを作ろう！ 挑戦状を送って、みんなのバケモンと対戦できる無料ブラウザゲーム。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:url" content="https://ragulai1214.github.io/orebake/">
+<meta property="og:title" content="俺のバケモンに勝てるやついる？www">
+<meta property="og:description" content="自分だけのバケモンを作って、挑戦状を送り合おう！ 登録不要の無料ブラウザゲーム。">
+<meta property="og:image" content="https://ragulai1214.github.io/orebake/og-orebake-v4.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ワンツーウサギとショクシュマシマシが対決！">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="俺のバケモンに勝てるやついる？www">
+<meta name="twitter:description" content="自分だけのバケモンを作って、挑戦状を送り合おう！ 登録不要の無料ブラウザゲーム。">
+<meta name="twitter:image" content="https://ragulai1214.github.io/orebake/og-orebake-v4.png">
+<meta name="twitter:image:alt" content="ワンツーウサギとショクシュマシマシが対決！">
+<link rel="stylesheet" href="styles/game.css?v=a8672e2a35fd">
+<body class="home craft">
+<dialog id="culture" open aria-label="読み込み画面">
+ <div class="cultureLogo" role="img" aria-label="俺のバケモンに勝てるやついる？www"></div>
+ <div class="cultureDish">
+  <canvas width="360" height="360" aria-hidden="true"></canvas>
+  <b></b>
+ </div>
+ <div class="cultureInfo">
+  <div class="cultureLine"><span role="status">読み込み中…</span><span class="culturePercent" aria-hidden="true"></span></div>
+  <progress max="100" aria-label="読み込み進捗"></progress>
+  <div class="cultureActions">
+   <button class="retry" hidden>再試行</button><button class="primary" hidden>そのまま進む</button>
+   <form><button>再読み込み</button></form>
+  </div>
+ </div>
+ <small>ver1.0</small>
+</dialog>
+<div id="title">
+ <div class="edition">ver1.0</div>
+ <div class="controls"><button id="guide">？ 遊び方</button><button id="audio">音を開始</button></div>
+ <div class="titleContent">
+  <h1><img id="gameLogo" src="assets/orebake-logo-v4.webp" width="960" height="640" fetchpriority="high" alt="俺のバケモンに勝てるやついる？www"></h1>
+  <div class="menu">
+   <button data-open="story" class="primary">ストーリーモード</button>
+   <button data-open="editor">バケモンを作る</button>
+   <button data-open="book">マイバケモン</button>
+   <button data-open="fight">対戦する</button>
+  </div>
+ </div>
+</div>
+<header><button id="home">← タイトル</button><strong class="editorBrand"></strong><nav>
+<button id="story">ストーリー</button><button id="book">マイバケモン</button><button id="save">保存</button><button id="share">共有</button><button id="sound">音を開始</button><button id="help">？</button></nav></header>
+<main>
+<div id="modes"><button id="paint" class="primary">パーツ工房</button><button id="ultimate">必殺技工房</button><button id="cry">鳴き声</button><button id="brain">性格・作戦</button><button id="inspect">育成・性能</button><button id="fresh">＋ 白紙から作る</button></div>
+<aside id="supply"><h2>パーツを貼る</h2><div id="categories"></div><div id="stickers"></div><h2>パーツの色</h2><div id="brushes"></div><div id="inks"></div></aside>
+<section id="stage">
+<div id="top"><input id="name" maxlength="24" aria-label="バケモンの名前"><div id="viewTools"><button id="zoomOut" aria-label="縮小">−</button><button id="zoom" title="全体を表示して中央に戻す">100%</button><button id="zoomIn" aria-label="拡大">＋</button><button id="panTool" aria-pressed="false" title="ドラッグで上下左右に移動">✥ 移動</button></div><button id="undo" title="元に戻す">↶</button><button id="redo" title="やり直す">↷</button></div>
+<div id="field"><canvas id="view"></canvas><div id="hud"></div><div id="tip"></div></div>
+<div id="bottom"><div id="points"></div><button id="swim">▶ 動作テスト</button><button id="fight" class="primary">対戦する！</button></div>
+</section>
+<aside id="layers"></aside>
+</main>
+<dialog id="pop"></dialog><output hidden></output>
+<script src="game.js?v=e0af3fd5457a"></script></body></html>
